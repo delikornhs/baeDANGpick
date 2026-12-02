@@ -1,14 +1,7 @@
 {
-  "checked_at": "2026-11-30 22:15",
+  "checked_at": "2026-12-02 06:24",
   "compared": true,
   "tolerance_pct": 0.5,
-  "mismatch_count": 1,
-  "mismatches": [
-    {
-      "code": "292500",
-      "name": "SOL KRX300",
-      "date": "2026-11-27",
-      "gap_pct": 3.95
-    }
-  ]
+  "mismatch_count": 0,
+  "mismatches": []
 }
