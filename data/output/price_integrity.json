@@ -1,32 +1,7 @@
 {
-  "checked_at": "2026-12-08 21:03",
+  "checked_at": "2026-12-09 23:59",
   "compared": true,
   "tolerance_pct": 0.5,
-  "mismatch_count": 4,
-  "mismatches": [
-    {
-      "code": "225050",
-      "name": "TIGER 유로스탁스레버리지(합성 H)",
-      "date": "2026-12-07",
-      "gap_pct": 1.49
-    },
-    {
-      "code": "114460",
-      "name": "ACE 국고채 3년",
-      "date": "2026-11-19",
-      "gap_pct": 1.02
-    },
-    {
-      "code": "114100",
-      "name": "RISE 국고채3년",
-      "date": "2026-10-15",
-      "gap_pct": 1.02
-    },
-    {
-      "code": "114470",
-      "name": "KIWOOM 국고채3년",
-      "date": "2026-12-02",
-      "gap_pct": 0.95
-    }
-  ]
+  "mismatch_count": 0,
+  "mismatches": []
 }
