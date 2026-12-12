@@ -1,7 +1,1208 @@
 {
-  "checked_at": "2026-12-11 02:11",
+  "checked_at": "2026-12-12 02:06",
   "compared": true,
   "tolerance_pct": 0.5,
-  "mismatch_count": 0,
-  "mismatches": []
+  "mismatch_count": 483,
+  "mismatches": [
+    {
+      "code": "491700",
+      "name": "HK 200증권상장지수투자 신탁[주식]",
+      "date": "2026-12-11",
+      "gap_pct": 5.98
+    },
+    {
+      "code": "0098Z0",
+      "name": "FOCUS 200",
+      "date": "2026-12-11",
+      "gap_pct": 5.43
+    },
+    {
+      "code": "145850",
+      "name": "TREX 펀더멘탈 200",
+      "date": "2026-12-11",
+      "gap_pct": 4.4
+    },
+    {
+      "code": "243890",
+      "name": "TIGER 200에너지화학레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 4.4
+    },
+    {
+      "code": "438320",
+      "name": "TIGER차이나항셍테크레버리지(합성)",
+      "date": "2026-12-11",
+      "gap_pct": 4.38
+    },
+    {
+      "code": "0104G0",
+      "name": "PLUS K방산레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 3.88
+    },
+    {
+      "code": "285690",
+      "name": "FOCUS ESG리더스",
+      "date": "2026-12-11",
+      "gap_pct": 3.88
+    },
+    {
+      "code": "291890",
+      "name": "KODEX MSCI EM선물(H)",
+      "date": "2026-12-11",
+      "gap_pct": 3.44
+    },
+    {
+      "code": "402460",
+      "name": "HANARO Fn K-메타버스MZ",
+      "date": "2026-12-11",
+      "gap_pct": 3.31
+    },
+    {
+      "code": "0089D0",
+      "name": "KODEX 금융고배당TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 3.0
+    },
+    {
+      "code": "412570",
+      "name": "TIGER 2차전지TOP10 레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 2.74
+    },
+    {
+      "code": "102970",
+      "name": "KODEX 증권",
+      "date": "2026-12-11",
+      "gap_pct": 2.71
+    },
+    {
+      "code": "0005D0",
+      "name": "SOL 전고체배터리&amp;실리콘음극재",
+      "date": "2026-12-11",
+      "gap_pct": 2.64
+    },
+    {
+      "code": "0067Y0",
+      "name": "TIGER차이나AI소프트웨어",
+      "date": "2026-12-11",
+      "gap_pct": 2.62
+    },
+    {
+      "code": "456680",
+      "name": "TIGER 차이나전기차레버리지(합성)",
+      "date": "2026-12-11",
+      "gap_pct": 2.5
+    },
+    {
+      "code": "441800",
+      "name": "TIME Korea플러스배당액티브",
+      "date": "2026-12-11",
+      "gap_pct": 2.4
+    },
+    {
+      "code": "256450",
+      "name": "PLUS 심천차이넥스트(합성)",
+      "date": "2026-12-11",
+      "gap_pct": 2.39
+    },
+    {
+      "code": "117680",
+      "name": "KODEX 철강",
+      "date": "2026-12-11",
+      "gap_pct": 2.37
+    },
+    {
+      "code": "498860",
+      "name": "RISE 코리아금융고배당",
+      "date": "2026-12-11",
+      "gap_pct": 2.35
+    },
+    {
+      "code": "465330",
+      "name": "RISE 2차전지TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 2.32
+    },
+    {
+      "code": "455860",
+      "name": "SOL 2차전지소부장Fn",
+      "date": "2026-12-11",
+      "gap_pct": 2.32
+    },
+    {
+      "code": "243880",
+      "name": "TIGER 200IT레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 2.23
+    },
+    {
+      "code": "391600",
+      "name": "ACE 미국친환경그린테마",
+      "date": "2026-12-11",
+      "gap_pct": 2.23
+    },
+    {
+      "code": "457990",
+      "name": "PLUS 태양광&amp;ESS",
+      "date": "2026-12-11",
+      "gap_pct": 2.22
+    },
+    {
+      "code": "0098F0",
+      "name": "KODEX 원자력SMR",
+      "date": "2026-12-11",
+      "gap_pct": 2.13
+    },
+    {
+      "code": "0043Y0",
+      "name": "TIMEFOLIO 차이나AI테크액티브",
+      "date": "2026-12-11",
+      "gap_pct": 2.13
+    },
+    {
+      "code": "204480",
+      "name": "TIGER 차이나CSI300레버리지(합성)",
+      "date": "2026-12-11",
+      "gap_pct": 2.07
+    },
+    {
+      "code": "157500",
+      "name": "TIGER 증권",
+      "date": "2026-12-11",
+      "gap_pct": 2.05
+    },
+    {
+      "code": "314700",
+      "name": "HANARO 농업융복합산업",
+      "date": "2026-12-11",
+      "gap_pct": 2.04
+    },
+    {
+      "code": "419650",
+      "name": "PLUS 글로벌수소&amp;차세대연료전지",
+      "date": "2026-12-11",
+      "gap_pct": 2.04
+    },
+    {
+      "code": "279540",
+      "name": "KODEX 최소변동성",
+      "date": "2026-12-11",
+      "gap_pct": 2.04
+    },
+    {
+      "code": "117460",
+      "name": "KODEX 에너지화학",
+      "date": "2026-12-11",
+      "gap_pct": 2.03
+    },
+    {
+      "code": "371870",
+      "name": "ACE 차이나항셍테크",
+      "date": "2026-12-11",
+      "gap_pct": 2.02
+    },
+    {
+      "code": "498410",
+      "name": "KODEX 금융고배당TOP10타겟위클리커버드콜",
+      "date": "2026-12-11",
+      "gap_pct": 2.02
+    },
+    {
+      "code": "465350",
+      "name": "RISE 2차전지TOP10인버스(합성)",
+      "date": "2026-12-11",
+      "gap_pct": 2.01
+    },
+    {
+      "code": "289040",
+      "name": "KODEX MSCI KOREA ESG유니버설",
+      "date": "2026-12-11",
+      "gap_pct": 2.01
+    },
+    {
+      "code": "469070",
+      "name": "RISE AI&amp;로봇",
+      "date": "2026-12-11",
+      "gap_pct": 1.98
+    },
+    {
+      "code": "0067V0",
+      "name": "TIGER차이나글로벌리더스TOP3+",
+      "date": "2026-12-11",
+      "gap_pct": 1.96
+    },
+    {
+      "code": "0000Z0",
+      "name": "RISE 바이오TOP10액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.95
+    },
+    {
+      "code": "462010",
+      "name": "TIGER 2차전지소재Fn",
+      "date": "2026-12-11",
+      "gap_pct": 1.95
+    },
+    {
+      "code": "364980",
+      "name": "TIGER 2차전지TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.95
+    },
+    {
+      "code": "139250",
+      "name": "TIGER 200 에너지화학",
+      "date": "2026-12-11",
+      "gap_pct": 1.95
+    },
+    {
+      "code": "368680",
+      "name": "KODEX K-뉴딜디지털플러스",
+      "date": "2026-12-11",
+      "gap_pct": 1.94
+    },
+    {
+      "code": "305720",
+      "name": "KODEX 2차전지산업",
+      "date": "2026-12-11",
+      "gap_pct": 1.92
+    },
+    {
+      "code": "139240",
+      "name": "TIGER 200 철강소재",
+      "date": "2026-12-11",
+      "gap_pct": 1.89
+    },
+    {
+      "code": "372330",
+      "name": "KODEX 차이나항셍테크",
+      "date": "2026-12-11",
+      "gap_pct": 1.89
+    },
+    {
+      "code": "337120",
+      "name": "KODEX 멀티팩터",
+      "date": "2026-12-11",
+      "gap_pct": 1.89
+    },
+    {
+      "code": "140700",
+      "name": "KODEX 보험",
+      "date": "2026-12-11",
+      "gap_pct": 1.89
+    },
+    {
+      "code": "0113D0",
+      "name": "TIMEFOLIO 글로벌탑픽액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.89
+    },
+    {
+      "code": "117700",
+      "name": "KODEX 건설",
+      "date": "2026-12-11",
+      "gap_pct": 1.87
+    },
+    {
+      "code": "256440",
+      "name": "ACE MSCI인도네시아(합성)",
+      "date": "2026-12-11",
+      "gap_pct": 1.86
+    },
+    {
+      "code": "278240",
+      "name": "RISE 코스닥150선물레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 1.84
+    },
+    {
+      "code": "337150",
+      "name": "KODEX 200exTOP",
+      "date": "2026-12-11",
+      "gap_pct": 1.83
+    },
+    {
+      "code": "0154F0",
+      "name": "WON 초대형IB&amp;금융지주",
+      "date": "2026-12-11",
+      "gap_pct": 1.83
+    },
+    {
+      "code": "0111J0",
+      "name": "HANARO 증권고배당TOP3플러스",
+      "date": "2026-12-11",
+      "gap_pct": 1.83
+    },
+    {
+      "code": "0048K0",
+      "name": "KODEX 차이나휴머노이드로봇",
+      "date": "2026-12-11",
+      "gap_pct": 1.83
+    },
+    {
+      "code": "0080Y0",
+      "name": "SOL 조선TOP3플러스레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 1.83
+    },
+    {
+      "code": "140570",
+      "name": "RISE 수출주",
+      "date": "2026-12-11",
+      "gap_pct": 1.82
+    },
+    {
+      "code": "244580",
+      "name": "KODEX 바이오",
+      "date": "2026-12-11",
+      "gap_pct": 1.81
+    },
+    {
+      "code": "422420",
+      "name": "RISE 2차전지액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.79
+    },
+    {
+      "code": "130680",
+      "name": "TIGER 원유선물Enhanced(H)",
+      "date": "2026-12-11",
+      "gap_pct": 1.76
+    },
+    {
+      "code": "139220",
+      "name": "TIGER 200 건설",
+      "date": "2026-12-11",
+      "gap_pct": 1.75
+    },
+    {
+      "code": "466940",
+      "name": "TIGER 은행고배당플러스TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.73
+    },
+    {
+      "code": "305540",
+      "name": "TIGER 2차전지테마",
+      "date": "2026-12-11",
+      "gap_pct": 1.73
+    },
+    {
+      "code": "091170",
+      "name": "KODEX 은행",
+      "date": "2026-12-11",
+      "gap_pct": 1.73
+    },
+    {
+      "code": "371150",
+      "name": "RISE 차이나항셍테크",
+      "date": "2026-12-11",
+      "gap_pct": 1.72
+    },
+    {
+      "code": "139270",
+      "name": "TIGER 200 금융",
+      "date": "2026-12-11",
+      "gap_pct": 1.71
+    },
+    {
+      "code": "469170",
+      "name": "ACE 포스코그룹포커스",
+      "date": "2026-12-11",
+      "gap_pct": 1.71
+    },
+    {
+      "code": "139320",
+      "name": "TIGER 금은선물(H)",
+      "date": "2026-12-11",
+      "gap_pct": 1.7
+    },
+    {
+      "code": "404540",
+      "name": "TIGER KRX기후변화솔루션",
+      "date": "2026-12-11",
+      "gap_pct": 1.69
+    },
+    {
+      "code": "461950",
+      "name": "KODEX 2차전지핵심소재10",
+      "date": "2026-12-11",
+      "gap_pct": 1.69
+    },
+    {
+      "code": "434730",
+      "name": "HANARO 원자력iSelect",
+      "date": "2026-12-11",
+      "gap_pct": 1.68
+    },
+    {
+      "code": "0079X0",
+      "name": "ACE BYD밸류체인액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.68
+    },
+    {
+      "code": "0091P0",
+      "name": "TIGER 코리아원자력",
+      "date": "2026-12-11",
+      "gap_pct": 1.67
+    },
+    {
+      "code": "480460",
+      "name": "WON한국부동산TOP3플러스",
+      "date": "2026-12-11",
+      "gap_pct": 1.67
+    },
+    {
+      "code": "0131A0",
+      "name": "SOL 차이나소비트렌드",
+      "date": "2026-12-11",
+      "gap_pct": 1.66
+    },
+    {
+      "code": "365000",
+      "name": "TIGER 인터넷TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.66
+    },
+    {
+      "code": "497780",
+      "name": "KoAct 미국천연가스인프라액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.66
+    },
+    {
+      "code": "404260",
+      "name": "KODEX 기후변화솔루션",
+      "date": "2026-12-11",
+      "gap_pct": 1.64
+    },
+    {
+      "code": "495750",
+      "name": "HANARO 코리아밸류업",
+      "date": "2026-12-11",
+      "gap_pct": 1.63
+    },
+    {
+      "code": "461910",
+      "name": "PLUS 미국테크TOP10레버리지(합성)",
+      "date": "2026-12-11",
+      "gap_pct": 1.63
+    },
+    {
+      "code": "446700",
+      "name": "RISE 배터리 리사이클링",
+      "date": "2026-12-11",
+      "gap_pct": 1.62
+    },
+    {
+      "code": "377990",
+      "name": "TIGER Fn신재생에너지",
+      "date": "2026-12-11",
+      "gap_pct": 1.62
+    },
+    {
+      "code": "275280",
+      "name": "KODEX 모멘텀주",
+      "date": "2026-12-11",
+      "gap_pct": 1.6
+    },
+    {
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 1.59
+    },
+    {
+      "code": "375770",
+      "name": "KODEX 탄소효율그린뉴딜",
+      "date": "2026-12-11",
+      "gap_pct": 1.59
+    },
+    {
+      "code": "462900",
+      "name": "KoAct 바이오헬스케어액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.59
+    },
+    {
+      "code": "416090",
+      "name": "ACE 중국과창판STAR50",
+      "date": "2026-12-11",
+      "gap_pct": 1.58
+    },
+    {
+      "code": "371160",
+      "name": "TIGER 차이나항셍테크",
+      "date": "2026-12-11",
+      "gap_pct": 1.58
+    },
+    {
+      "code": "484880",
+      "name": "SOL 금융지주플러스고배당",
+      "date": "2026-12-11",
+      "gap_pct": 1.57
+    },
+    {
+      "code": "307510",
+      "name": "TIGER 의료기기",
+      "date": "2026-12-11",
+      "gap_pct": 1.57
+    },
+    {
+      "code": "138530",
+      "name": "TIGER LG그룹플러스",
+      "date": "2026-12-11",
+      "gap_pct": 1.57
+    },
+    {
+      "code": "487240",
+      "name": "KODEX AI전력핵심설비",
+      "date": "2026-12-11",
+      "gap_pct": 1.55
+    },
+    {
+      "code": "0101N0",
+      "name": "RISE AI 전력인프라",
+      "date": "2026-12-11",
+      "gap_pct": 1.54
+    },
+    {
+      "code": "395280",
+      "name": "HANARO Fn K-게임",
+      "date": "2026-12-11",
+      "gap_pct": 1.54
+    },
+    {
+      "code": "465660",
+      "name": "TIGER 일본반도체FACTSET",
+      "date": "2026-12-11",
+      "gap_pct": 1.53
+    },
+    {
+      "code": "234310",
+      "name": "RISE V&amp;S셀렉트밸류",
+      "date": "2026-12-11",
+      "gap_pct": 1.53
+    },
+    {
+      "code": "307520",
+      "name": "TIGER 지주회사",
+      "date": "2026-12-11",
+      "gap_pct": 1.51
+    },
+    {
+      "code": "279530",
+      "name": "KODEX 고배당주",
+      "date": "2026-12-11",
+      "gap_pct": 1.5
+    },
+    {
+      "code": "380340",
+      "name": "ACE 코리아AI테크핵심산업",
+      "date": "2026-12-11",
+      "gap_pct": 1.5
+    },
+    {
+      "code": "445290",
+      "name": "KODEX 로봇액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.49
+    },
+    {
+      "code": "284980",
+      "name": "RISE 200금융",
+      "date": "2026-12-11",
+      "gap_pct": 1.49
+    },
+    {
+      "code": "0194R0",
+      "name": "KIWOOM SK하이닉스선물단일종목레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 1.49
+    },
+    {
+      "code": "0052D0",
+      "name": "TIGER 코리아배당다우존스",
+      "date": "2026-12-11",
+      "gap_pct": 1.48
+    },
+    {
+      "code": "0080G0",
+      "name": "KODEX 방산TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.48
+    },
+    {
+      "code": "0117V0",
+      "name": "TIGER 코리아AI전력기기TOP3플러스",
+      "date": "2026-12-11",
+      "gap_pct": 1.47
+    },
+    {
+      "code": "445150",
+      "name": "KODEX 친환경조선해운액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.47
+    },
+    {
+      "code": "381570",
+      "name": "HANARO Fn친환경에너지",
+      "date": "2026-12-11",
+      "gap_pct": 1.46
+    },
+    {
+      "code": "385600",
+      "name": "ACE 2차전지&amp;친환경차액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.45
+    },
+    {
+      "code": "375760",
+      "name": "HANARO 탄소효율그린뉴딜",
+      "date": "2026-12-11",
+      "gap_pct": 1.45
+    },
+    {
+      "code": "227830",
+      "name": "PLUS 코스피",
+      "date": "2026-12-11",
+      "gap_pct": 1.44
+    },
+    {
+      "code": "217770",
+      "name": "TIGER 원유선물인버스(H)",
+      "date": "2026-12-11",
+      "gap_pct": 1.44
+    },
+    {
+      "code": "385510",
+      "name": "KODEX 신재생에너지액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.44
+    },
+    {
+      "code": "0234N0",
+      "name": "KIWOOM삼성SK그룹TOP4+",
+      "date": "2026-12-11",
+      "gap_pct": 1.43
+    },
+    {
+      "code": "463250",
+      "name": "TIGER K방산&amp;우주",
+      "date": "2026-12-11",
+      "gap_pct": 1.43
+    },
+    {
+      "code": "0128D0",
+      "name": "PLUS 차이나항셍테크위클리타겟커버드콜",
+      "date": "2026-12-11",
+      "gap_pct": 1.43
+    },
+    {
+      "code": "0018C0",
+      "name": "PLUS 고배당주위클리고정커버드콜",
+      "date": "2026-12-11",
+      "gap_pct": 1.42
+    },
+    {
+      "code": "448570",
+      "name": "FOCUS AI코리아액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.42
+    },
+    {
+      "code": "469160",
+      "name": "ACE 일본반도체",
+      "date": "2026-12-11",
+      "gap_pct": 1.42
+    },
+    {
+      "code": "289260",
+      "name": "TIGER MSCI KOREA ESG리더스",
+      "date": "2026-12-11",
+      "gap_pct": 1.42
+    },
+    {
+      "code": "395150",
+      "name": "KODEX 웹툰&amp;드라마",
+      "date": "2026-12-11",
+      "gap_pct": 1.41
+    },
+    {
+      "code": "0000J0",
+      "name": "PLUS 한화그룹주",
+      "date": "2026-12-11",
+      "gap_pct": 1.41
+    },
+    {
+      "code": "219900",
+      "name": "ACE 중국본토CSI300레버리지(합성)",
+      "date": "2026-12-11",
+      "gap_pct": 1.4
+    },
+    {
+      "code": "213610",
+      "name": "KODEX 삼성그룹밸류",
+      "date": "2026-12-11",
+      "gap_pct": 1.4
+    },
+    {
+      "code": "489030",
+      "name": "PLUS 고배당주위클리커버드콜",
+      "date": "2026-12-11",
+      "gap_pct": 1.4
+    },
+    {
+      "code": "0142D0",
+      "name": "TIGER 미국AI데이터센터TOP4Plus",
+      "date": "2026-12-11",
+      "gap_pct": 1.39
+    },
+    {
+      "code": "244670",
+      "name": "KODEX 밸류Plus",
+      "date": "2026-12-11",
+      "gap_pct": 1.39
+    },
+    {
+      "code": "0115D0",
+      "name": "KODEX 조선TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.38
+    },
+    {
+      "code": "469790",
+      "name": "KIWOOM 코리아테크TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.38
+    },
+    {
+      "code": "091220",
+      "name": "TIGER 은행",
+      "date": "2026-12-11",
+      "gap_pct": 1.38
+    },
+    {
+      "code": "140580",
+      "name": "RISE 우량업종대표주",
+      "date": "2026-12-11",
+      "gap_pct": 1.37
+    },
+    {
+      "code": "429980",
+      "name": "SOL 한국형글로벌전기차&amp;2차전지액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.36
+    },
+    {
+      "code": "292500",
+      "name": "SOL KRX300",
+      "date": "2026-12-11",
+      "gap_pct": 1.35
+    },
+    {
+      "code": "0189Z0",
+      "name": "DAISHIN 금융&amp;지주고배당",
+      "date": "2026-12-11",
+      "gap_pct": 1.34
+    },
+    {
+      "code": "412770",
+      "name": "TIGER글로벌AI플랫폼액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.34
+    },
+    {
+      "code": "464600",
+      "name": "SOL 자동차소부장Fn",
+      "date": "2026-12-11",
+      "gap_pct": 1.33
+    },
+    {
+      "code": "227550",
+      "name": "TIGER 200 산업재",
+      "date": "2026-12-11",
+      "gap_pct": 1.33
+    },
+    {
+      "code": "371460",
+      "name": "TIGER차이나전기차SOLACTIVE",
+      "date": "2026-12-11",
+      "gap_pct": 1.32
+    },
+    {
+      "code": "364960",
+      "name": "TIGER BBIG",
+      "date": "2026-12-11",
+      "gap_pct": 1.32
+    },
+    {
+      "code": "334700",
+      "name": "RISE 팔라듐선물인버스(H)",
+      "date": "2026-12-11",
+      "gap_pct": 1.32
+    },
+    {
+      "code": "419420",
+      "name": "KODEX 미국클린에너지나스닥",
+      "date": "2026-12-11",
+      "gap_pct": 1.31
+    },
+    {
+      "code": "385590",
+      "name": "ACE ESG액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.31
+    },
+    {
+      "code": "226980",
+      "name": "KODEX 200중소형",
+      "date": "2026-12-11",
+      "gap_pct": 1.3
+    },
+    {
+      "code": "159800",
+      "name": "마이티 코스피100",
+      "date": "2026-12-11",
+      "gap_pct": 1.3
+    },
+    {
+      "code": "0210E0",
+      "name": "PLUS 200커버드콜액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.29
+    },
+    {
+      "code": "364990",
+      "name": "TIGER 게임 TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.29
+    },
+    {
+      "code": "0047A0",
+      "name": "TIGER차이나테크TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.28
+    },
+    {
+      "code": "253150",
+      "name": "PLUS 200선물레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 1.28
+    },
+    {
+      "code": "454320",
+      "name": "HANARO CAPEX설비투자iSelect",
+      "date": "2026-12-11",
+      "gap_pct": 1.27
+    },
+    {
+      "code": "482030",
+      "name": "KoAct 반도체&amp;2차전지핵심소재액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.26
+    },
+    {
+      "code": "407300",
+      "name": "HANARO Fn골프테마",
+      "date": "2026-12-11",
+      "gap_pct": 1.25
+    },
+    {
+      "code": "0092B0",
+      "name": "SOL 한국원자력SMR",
+      "date": "2026-12-11",
+      "gap_pct": 1.25
+    },
+    {
+      "code": "495940",
+      "name": "RISE 미국AI테크액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.24
+    },
+    {
+      "code": "0105D0",
+      "name": "SOL 한국AI소프트웨어",
+      "date": "2026-12-11",
+      "gap_pct": 1.24
+    },
+    {
+      "code": "325010",
+      "name": "KODEX 성장주",
+      "date": "2026-12-11",
+      "gap_pct": 1.24
+    },
+    {
+      "code": "407310",
+      "name": "HANARO 200 TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.23
+    },
+    {
+      "code": "195920",
+      "name": "TIGER 일본TOPIX(합성 H)",
+      "date": "2026-12-11",
+      "gap_pct": 1.23
+    },
+    {
+      "code": "395170",
+      "name": "KODEX Top10동일가중",
+      "date": "2026-12-11",
+      "gap_pct": 1.23
+    },
+    {
+      "code": "394660",
+      "name": "TIGER 글로벌자율주행&amp;전기차SOLACTIVE",
+      "date": "2026-12-11",
+      "gap_pct": 1.23
+    },
+    {
+      "code": "228820",
+      "name": "TIGER KTOP30",
+      "date": "2026-12-11",
+      "gap_pct": 1.23
+    },
+    {
+      "code": "300640",
+      "name": "RISE 게임테마",
+      "date": "2026-12-11",
+      "gap_pct": 1.23
+    },
+    {
+      "code": "404650",
+      "name": "SOL KRX기후변화솔루션",
+      "date": "2026-12-11",
+      "gap_pct": 1.23
+    },
+    {
+      "code": "387280",
+      "name": "TIGER 퓨처모빌리티액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.22
+    },
+    {
+      "code": "450910",
+      "name": "SOL 코스닥150",
+      "date": "2026-12-11",
+      "gap_pct": 1.22
+    },
+    {
+      "code": "290130",
+      "name": "RISE ESG사회책임투자",
+      "date": "2026-12-11",
+      "gap_pct": 1.2
+    },
+    {
+      "code": "491820",
+      "name": "HANARO 전력설비투자",
+      "date": "2026-12-11",
+      "gap_pct": 1.2
+    },
+    {
+      "code": "490480",
+      "name": "SOL K방산",
+      "date": "2026-12-11",
+      "gap_pct": 1.19
+    },
+    {
+      "code": "0152E0",
+      "name": "SOL 배당성향탑픽액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.19
+    },
+    {
+      "code": "157490",
+      "name": "TIGER 소프트웨어",
+      "date": "2026-12-11",
+      "gap_pct": 1.19
+    },
+    {
+      "code": "183710",
+      "name": "RISE 주식혼합",
+      "date": "2026-12-11",
+      "gap_pct": 1.19
+    },
+    {
+      "code": "475050",
+      "name": "ACE KPOP포커스",
+      "date": "2026-12-11",
+      "gap_pct": 1.18
+    },
+    {
+      "code": "494670",
+      "name": "TIGER 조선TOP10",
+      "date": "2026-12-11",
+      "gap_pct": 1.18
+    },
+    {
+      "code": "391670",
+      "name": "HK 베스트일레븐액티브상 장지수투자신탁[주식]",
+      "date": "2026-12-11",
+      "gap_pct": 1.18
+    },
+    {
+      "code": "210780",
+      "name": "TIGER 코스피고배당",
+      "date": "2026-12-11",
+      "gap_pct": 1.17
+    },
+    {
+      "code": "337140",
+      "name": "KODEX 코스피대형주",
+      "date": "2026-12-11",
+      "gap_pct": 1.17
+    },
+    {
+      "code": "223190",
+      "name": "KODEX 200가치저변동",
+      "date": "2026-12-11",
+      "gap_pct": 1.17
+    },
+    {
+      "code": "226490",
+      "name": "KODEX 코스피",
+      "date": "2026-12-11",
+      "gap_pct": 1.17
+    },
+    {
+      "code": "449450",
+      "name": "PLUS K방산",
+      "date": "2026-12-11",
+      "gap_pct": 1.17
+    },
+    {
+      "code": "123320",
+      "name": "TIGER 레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 1.16
+    },
+    {
+      "code": "385520",
+      "name": "KODEX 자율주행액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.16
+    },
+    {
+      "code": "0068M0",
+      "name": "KODEX 미국S&amp;P500버퍼6월액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.16
+    },
+    {
+      "code": "0199C0",
+      "name": "ACE 고배당주Plus커버드콜액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.15
+    },
+    {
+      "code": "292190",
+      "name": "KODEX KRX300",
+      "date": "2026-12-11",
+      "gap_pct": 1.15
+    },
+    {
+      "code": "0038A0",
+      "name": "KODEX 미국휴머노이드로봇",
+      "date": "2026-12-11",
+      "gap_pct": 1.15
+    },
+    {
+      "code": "445910",
+      "name": "TIGER MKF배당귀족",
+      "date": "2026-12-11",
+      "gap_pct": 1.15
+    },
+    {
+      "code": "105780",
+      "name": "RISE 5대그룹주",
+      "date": "2026-12-11",
+      "gap_pct": 1.15
+    },
+    {
+      "code": "0082F0",
+      "name": "HANARO 유럽방산",
+      "date": "2026-12-11",
+      "gap_pct": 1.14
+    },
+    {
+      "code": "417450",
+      "name": "RISE 글로벌수소경제",
+      "date": "2026-12-11",
+      "gap_pct": 1.14
+    },
+    {
+      "code": "161510",
+      "name": "PLUS 고배당주",
+      "date": "2026-12-11",
+      "gap_pct": 1.14
+    },
+    {
+      "code": "411540",
+      "name": "SOL 200 Top10",
+      "date": "2026-12-11",
+      "gap_pct": 1.14
+    },
+    {
+      "code": "0094X0",
+      "name": "1Q 샤오미밸류체인액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.14
+    },
+    {
+      "code": "0223A0",
+      "name": "RISE 코스닥커버드콜액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.13
+    },
+    {
+      "code": "277650",
+      "name": "TIGER 코스피중형주",
+      "date": "2026-12-11",
+      "gap_pct": 1.12
+    },
+    {
+      "code": "0118S0",
+      "name": "SOL 미국넥스트테크TOP10액티브",
+      "date": "2026-12-11",
+      "gap_pct": 1.12
+    },
+    {
+      "code": "0053L0",
+      "name": "TIGER 차이나휴머노이드로봇",
+      "date": "2026-12-11",
+      "gap_pct": 1.12
+    },
+    {
+      "code": "104530",
+      "name": "KIWOOM 코리아고배당",
+      "date": "2026-12-11",
+      "gap_pct": 1.12
+    },
+    {
+      "code": "267770",
+      "name": "TIGER 200선물레버리지",
+      "date": "2026-12-11",
+      "gap_pct": 1.11
+    },
+    {
+      "code": "266420",
+      "name": "KODEX 헬스케어",
+      "date": "2026-12-11",
+      "gap_pct": 1.1
+    },
+    {
+      "code": "174350",
+      "name": "TIGER 로우볼",
+      "date": "2026-12-11",
+      "gap_pct": 1.1
+    },
+    {
+      "code": "487230",
+      "name": "KODEX 미국AI전력핵심인프라",
+      "date": "2026-12-11",
+      "gap_pct": 1.1
+    }
+  ]
 }
