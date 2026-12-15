@@ -1,5 +1,151 @@
 [
   {
+    "id": "2026-12-mid-data",
+    "type": "data",
+    "timing": "월중",
+    "month": "2026년 12월",
+    "sent_at": "2026-12-15",
+    "etfs": [
+      {
+        "code": "0094M0",
+        "name": "RISE 코리아밸류업위클리고정커버드콜",
+        "brand": "RISE",
+        "manager": "KB자산운용",
+        "pay": "2026-12-17",
+        "dist": 410,
+        "rate": 3.18
+      },
+      {
+        "code": "480020",
+        "name": "ACE미국빅테크7+데일리타겟커버드콜(합성)",
+        "brand": "ACE",
+        "manager": "한국투자신탁운용",
+        "pay": "2026-12-17",
+        "dist": 237,
+        "rate": 3.02
+      },
+      {
+        "code": "480040",
+        "name": "ACE미국반도체데일리타겟커버드콜(합성)",
+        "brand": "ACE",
+        "manager": "한국투자신탁운용",
+        "pay": "2026-12-17",
+        "dist": 293,
+        "rate": 3.01
+      },
+      {
+        "code": "0262Y0",
+        "name": "SOL 200커버드콜액티브",
+        "brand": "SOL",
+        "manager": "신한자산운용",
+        "pay": "2026-12-16",
+        "dist": 218,
+        "rate": 2.26
+      },
+      {
+        "code": "0132K0",
+        "name": "PLUS 테슬라위클리커버드콜채권혼합",
+        "brand": "PLUS",
+        "manager": "한화자산운용",
+        "pay": "2026-12-17",
+        "dist": 154,
+        "rate": 2.07
+      },
+      {
+        "code": "498400",
+        "name": "KODEX 200타겟위클리커버드콜",
+        "brand": "KODEX",
+        "manager": "삼성자산운용",
+        "pay": "2026-12-17",
+        "dist": 312,
+        "rate": 2.06
+      },
+      {
+        "code": "0262B0",
+        "name": "TIGER 200커버드콜액티브",
+        "brand": "TIGER",
+        "manager": "미래에셋자산운용",
+        "pay": "2026-12-17",
+        "dist": 188,
+        "rate": 2.01
+      },
+      {
+        "code": "480030",
+        "name": "ACE미국500데일리타겟커버드콜(합성)",
+        "brand": "ACE",
+        "manager": "한국투자신탁운용",
+        "pay": "2026-12-17",
+        "dist": 166,
+        "rate": 2.0
+      },
+      {
+        "code": "476800",
+        "name": "KODEX 한국부동산리츠인프라",
+        "brand": "KODEX",
+        "manager": "삼성자산운용",
+        "pay": "2026-12-17",
+        "dist": 60,
+        "rate": 1.58
+      },
+      {
+        "code": "490600",
+        "name": "RISE 미국배당100데일리고정커버드콜",
+        "brand": "RISE",
+        "manager": "KB자산운용",
+        "pay": "2026-12-17",
+        "dist": 137,
+        "rate": 1.58
+      },
+      {
+        "code": "0206G0",
+        "name": "1Q 현대차기아채권혼합50",
+        "brand": "1Q",
+        "manager": "하나자산운용",
+        "pay": "2026-12-16",
+        "dist": 108,
+        "rate": 1.53
+      },
+      {
+        "code": "0138T0",
+        "name": "RISE 미국S&amp;P500데일리고정커버드콜",
+        "brand": "RISE",
+        "manager": "KB자산운용",
+        "pay": "2026-12-17",
+        "dist": 124,
+        "rate": 1.5
+      },
+      {
+        "code": "0177R0",
+        "name": "TIGER 반도체TOP10커버드콜액티브",
+        "brand": "TIGER",
+        "manager": "미래에셋자산운용",
+        "pay": "2026-12-17",
+        "dist": 116,
+        "rate": 1.5
+      },
+      {
+        "code": "0018C0",
+        "name": "PLUS 고배당주위클리고정커버드콜",
+        "brand": "PLUS",
+        "manager": "한화자산운용",
+        "pay": "2026-12-17",
+        "dist": 117,
+        "rate": 1.25
+      },
+      {
+        "code": "493810",
+        "name": "TIGER 미국AI빅테크10타겟데일리커버드콜",
+        "brand": "TIGER",
+        "manager": "미래에셋자산운용",
+        "pay": "2026-12-17",
+        "dist": 112,
+        "rate": 1.24
+      }
+    ],
+    "sent": 30,
+    "failed": 0
+  },
+  {
     "id": "2026-12-mid-schedule",
     "type": "schedule",
     "timing": "월중",
