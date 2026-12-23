@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-end-schedule",
+    "type": "schedule",
+    "timing": "월말",
+    "month": "2026년 12월",
+    "sent_at": "2026-12-24",
+    "lastBuy": "2026-12-28",
+    "exDate": "2026-12-29",
+    "record": "2026-12-30",
+    "sent": 31,
+    "failed": 0
+  },
+  {
     "id": "2026-12-mid-data",
     "type": "data",
     "timing": "월중",
