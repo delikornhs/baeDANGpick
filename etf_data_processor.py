@@ -455,8 +455,11 @@ def build_latest(history: dict, target_month: str = None):
     seen_isins = set()
 
     # 1단계: 현재 기간 ETF (current=True)
+    # 월중·월말 회차에 모두 기록이 있으면 최신 기준일을 쓴다. 운용사가 회차를 옮긴 상품이
+    # 여기 걸리는데, 오래된 쪽을 쓰면 다음 회차까지 옛 분배금이 표시된다.
+    # (2026-12 PLUS 200커버드콜액티브: 월말→월중 이동 후에도 11/30 96원으로 표시)
     for isin, records in history.items():
-        for td in sorted(target_dates):
+        for td in sorted(target_dates, reverse=True):
             if td in records and isin not in seen_isins:
                 r = records[td]
                 latest.append(make_entry(isin, r, r["ex"], True))
