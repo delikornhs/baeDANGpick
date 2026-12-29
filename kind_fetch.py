@@ -23,6 +23,8 @@ from pathlib import Path
 
 import kind_client as kc
 
+from etf_data_processor import parse_dist
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -45,9 +47,9 @@ def parse_records(content: str) -> list:
         cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.DOTALL | re.IGNORECASE)
         cells = [re.sub(r"<[^>]+>", "", c).strip() for c in cells]
         if (len(cells) >= 5 and cells[0].startswith("KR") and cells[1]
-                and re.match(r"^\d+$", cells[4])):
+                and parse_dist(cells[4]) is not None):
             out.append({"isin": cells[0], "name": cells[1], "ex_date": cells[2],
-                        "dist": int(cells[4])})
+                        "dist": parse_dist(cells[4])})
     return out
 
 

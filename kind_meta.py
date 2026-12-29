@@ -20,6 +20,8 @@ import re
 import sys
 from pathlib import Path
 
+from etf_data_processor import parse_dist
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -39,7 +41,7 @@ def codes_in_raw() -> dict:
             cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.DOTALL | re.IGNORECASE)
             cells = [re.sub(r"<[^>]+>", "", c).strip() for c in cells]
             if (len(cells) >= 5 and cells[0].startswith("KR") and cells[1]
-                    and re.match(r"^\d+$", cells[4])):
+                    and parse_dist(cells[4]) is not None):
                 found[cells[0][3:9]] = cells[1]
     return found
 

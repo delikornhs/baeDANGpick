@@ -84,6 +84,19 @@ BRAND_TO_COMPANY = {
 }
 
 
+def parse_dist(text: str):
+    """
+    공시의 분배금 칸 → 정수. 금액이 아니면 None.
+
+    ⚠️ KIND는 1,000원 이상을 '1,950'처럼 쉼표로 적는다. 숫자만 받던 종전 조건은 그 줄을
+       오류 없이 통째로 버렸다 (2026-12-29 발견 — 2019년부터 115개 상품 288건 누락).
+    """
+    t = (text or "").strip()
+    if re.fullmatch(r"\d+|\d{1,3}(,\d{3})+", t):
+        return int(t.replace(",", ""))
+    return None
+
+
 # ── XLS 파싱 (KIND HTML-as-XLS 형식) ──
 def parse_xls(xls_path: Path) -> list:
     """KIND에서 받은 HTML-as-XLS 파일에서 ETF 분배금 데이터 추출"""
@@ -95,17 +108,18 @@ def parse_xls(xls_path: Path) -> list:
         for row_html in rows:
             cells = re.findall(r"<td[^>]*>(.*?)</td>", row_html, re.DOTALL | re.IGNORECASE)
             cells = [re.sub(r"<[^>]+>", "", c).strip() for c in cells]
-            if (len(cells) >= 5
-                    and cells[0].startswith("KR")
-                    and cells[1]
-                    and re.match(r"^\d+$", cells[4])):
+            if len(cells) >= 5 and cells[0].startswith("KR") and cells[1]:
+                dist = parse_dist(cells[4])
+                if dist is None:      # 조용히 버리지 않는다 — 새 표기가 나오면 로그로 알 수 있게
+                    print(f"  ⚠️  분배금을 읽지 못한 줄: {cells[1][:30]} '{cells[4][:20]}' ({xls_path.name})")
+                    continue
                 results.append({
                     "isin":     cells[0],
                     "code":     cells[0][3:9],
                     "name":     cells[1],
                     "ex_date":  cells[2],
                     "pay_date": cells[3],
-                    "dist":     int(cells[4]),
+                    "dist":     dist,
                 })
     except Exception as e:
         print(f"  ⚠️  파싱 오류 {xls_path.name}: {e}")
@@ -139,14 +153,14 @@ def parse_csv(path: Path) -> list:
                 if (len(row) >= 5
                         and row[0].startswith("KR")
                         and row[1].strip()
-                        and row[4].strip().isdigit()):
+                        and parse_dist(row[4]) is not None):
                     results.append({
                         "isin":     row[0].strip(),
                         "code":     row[0].strip()[3:9],
                         "name":     row[1].strip(),
                         "ex_date":  row[2].strip(),
                         "pay_date": row[3].strip(),
-                        "dist":     int(row[4].strip()),
+                        "dist":     parse_dist(row[4]),
                     })
     except Exception as e:
         print(f"  ⚠️  파싱 오류 {path.name}: {e}")
@@ -250,6 +264,12 @@ def classify_frequency(isin: str, history: dict) -> str:
             return "분기배당이상"
         name = list(records.values())[0].get("name", "")
         return classify_frequency_by_name(name)
+
+    # 마지막 분배까지 100일 넘게 비었으면 월배당을 그만둔 상품이다. 예전 월배당 기록이
+    # 많으면 아래 중앙값이 여전히 월배당을 가리켜 잘못 분류된다.
+    # (TIGER 우량회사채액티브: 2025-11까지 매월 235원 → 2026-11 연 1회 4,612원)
+    if gaps[-1] > 100:
+        return "분기배당이상"
 
     # 최근 3개 간격이 모두 월배당 수준이면 최근 전환으로 판단 → 월배당
     recent_gaps = gaps[-3:] if len(gaps) >= 3 else gaps
