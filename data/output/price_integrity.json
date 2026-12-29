@@ -1,7 +1,140 @@
 {
-  "checked_at": "2026-12-28 19:49",
+  "checked_at": "2026-12-29 17:03",
   "compared": true,
   "tolerance_pct": 0.5,
-  "mismatch_count": 0,
-  "mismatches": []
+  "mismatch_count": 22,
+  "mismatches": [
+    {
+      "code": "225130",
+      "name": "ACE 골드선물 레버리지(합성 H)",
+      "date": "2026-11-26",
+      "gap_pct": 4.11
+    },
+    {
+      "code": "426150",
+      "name": "WON 대한민국국고채액티브",
+      "date": "2026-10-26",
+      "gap_pct": 3.54
+    },
+    {
+      "code": "465610",
+      "name": "ACE 미국빅테크TOP7 Plus레버리지(합성)",
+      "date": "2026-12-09",
+      "gap_pct": 3.53
+    },
+    {
+      "code": "496020",
+      "name": "WON 전단채플러스액티브",
+      "date": "2026-11-27",
+      "gap_pct": 3.24
+    },
+    {
+      "code": "365780",
+      "name": "KINDEX 국고채10년",
+      "date": "2026-09-17",
+      "gap_pct": 3.06
+    },
+    {
+      "code": "458030",
+      "name": "WON 국공채머나마켓액티브",
+      "date": "2026-11-23",
+      "gap_pct": 2.97
+    },
+    {
+      "code": "488720",
+      "name": "WON 종합채권(AA-이상)액티브",
+      "date": "2026-09-23",
+      "gap_pct": 2.77
+    },
+    {
+      "code": "0113P0",
+      "name": "HK 머니마켓액티브",
+      "date": "2026-11-17",
+      "gap_pct": 2.72
+    },
+    {
+      "code": "130730",
+      "name": "KOSEF 단기자금",
+      "date": "2026-10-27",
+      "gap_pct": 2.62
+    },
+    {
+      "code": "190620",
+      "name": "KINDEX 단기통안채",
+      "date": "2026-10-08",
+      "gap_pct": 2.6
+    },
+    {
+      "code": "419890",
+      "name": "히어로즈 단기채권ESG액티브",
+      "date": "2026-10-13",
+      "gap_pct": 2.57
+    },
+    {
+      "code": "122260",
+      "name": "KOSEF 통안채",
+      "date": "2026-10-14",
+      "gap_pct": 2.52
+    },
+    {
+      "code": "292770",
+      "name": "KODEX 국채선물3년인버스",
+      "date": "2026-10-29",
+      "gap_pct": 2.43
+    },
+    {
+      "code": "176950",
+      "name": "KODEX 국채선물10년인버스",
+      "date": "2026-10-19",
+      "gap_pct": 2.42
+    },
+    {
+      "code": "298770",
+      "name": "KODEX 한국대만IT프리미어",
+      "date": "2026-12-11",
+      "gap_pct": 2.2
+    },
+    {
+      "code": "152380",
+      "name": "KODEX 국채선물10년",
+      "date": "2026-09-28",
+      "gap_pct": 2.09
+    },
+    {
+      "code": "252400",
+      "name": "RISE 200선물레버리지",
+      "date": "2020-03-19",
+      "gap_pct": 2.05
+    },
+    {
+      "code": "143850",
+      "name": "TIGER 미국S&amp;P500선물(H)",
+      "date": "2026-12-14",
+      "gap_pct": 1.96
+    },
+    {
+      "code": "448100",
+      "name": "WON 200",
+      "date": "2026-12-22",
+      "gap_pct": 1.23
+    },
+    {
+      "code": "213610",
+      "name": "KODEX 삼성그룹밸류",
+      "date": "2025-07-17",
+      "gap_pct": 1.07
+    },
+    {
+      "code": "102780",
+      "name": "KODEX 삼성그룹",
+      "date": "2025-06-17",
+      "gap_pct": 0.6
+    },
+    {
+      "code": "234310",
+      "name": "RISE V&amp;S셀렉트밸류",
+      "date": "2025-08-04",
+      "gap_pct": 0.51
+    }
+  ]
 }
