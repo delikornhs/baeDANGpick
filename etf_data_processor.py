@@ -25,7 +25,7 @@ import bisect
 import time
 import urllib.request
 from collections import defaultdict
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 try:
@@ -903,6 +903,40 @@ def unadjust_distributions(daily: list, recs: dict) -> list:
     return raw
 
 
+def unconfirmed_today(now_utc=None) -> str:
+    """
+    아직 장이 끝나지 않았으면 오늘 날짜(KST), 끝났으면 "".
+
+    러너 시계는 UTC라 KST로 바꿔 본다. 정규장은 15:30에 끝나지만 수능일은 16:30이라
+    17시를 경계로 한다(예약 시각은 17:30).
+    """
+    now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone(timedelta(hours=9)))
+    return now.strftime("%Y-%m-%d") if now.hour < 17 else ""
+
+
+def load_unconfirmed_dates() -> list:
+    """마지막 날 값이 장중 가격으로 저장된 날짜들 (_format.json)."""
+    try:
+        with open(PRICE_FORMAT_FILE, encoding="utf-8") as f:
+            return json.load(f).get("unconfirmed_dates", [])
+    except Exception:
+        return []
+
+
+def confirmed_only(prev_raw: list, unconfirmed: list) -> list:
+    """
+    어제 저장분에서 비교에 쓸 확정 종가만 남긴다.
+
+    예약 실행이 밀려 장중에 돌면 그날 가격이 종가로 저장되고, 다음 실행에서 진짜 종가로
+    바뀐다. 이를 '과거 종가가 바뀌었다'로 세면 거짓 경고가 수백 개 나온다
+    (2026-12-12 483개, 12-16 433개 — 뉴스레터 보류로 이어짐).
+    장중 값은 그 파일의 '마지막 날'에만 있을 수 있으므로 그 하루만 뺀다.
+    """
+    if prev_raw and prev_raw[-1][0] in unconfirmed:
+        return prev_raw[:-1]
+    return prev_raw
+
+
 def check_raw_consistency(code: str, new_raw: list, prev_raw: list, tol: float = 0.005):
     """
     오늘 변환한 원시 종가가 어제 저장한 원시 종가와 같은지 확인한다.
@@ -1387,6 +1421,8 @@ if __name__ == "__main__":
         code_dists    = dists_by_code(history_for_returns)
         # 저장된 종가 이력이 이미 원시 종가인지 (변환 도입 첫 실행이면 비교를 건너뛴다)
         prev_is_raw   = PRICE_FORMAT_FILE.exists()
+        unconfirmed   = load_unconfirmed_dates()     # 장중 가격이 저장된 날짜 (비교에서 제외)
+        today_open    = unconfirmed_today()          # 지금 장이 안 끝났으면 오늘 날짜
         mismatches    = []
         for i, item in enumerate(latest):
             code  = item["code"]
@@ -1401,7 +1437,7 @@ if __name__ == "__main__":
                             prev_raw = json.load(fp)
                     except Exception:
                         prev_raw = []
-                    bad = check_raw_consistency(code, daily, prev_raw)
+                    bad = check_raw_consistency(code, daily, confirmed_only(prev_raw, unconfirmed))
                     if bad:
                         mismatches.append((bad[0], code, item["name"], bad[1]))
                 close_samples.append((daily[-1][0], daily[-1][1], item.get("price")))
@@ -1444,8 +1480,14 @@ if __name__ == "__main__":
                                for g, c, n, d in sorted(mismatches, reverse=True)[:200]],
             }, f, ensure_ascii=False, indent=2)
         with open(PRICE_FORMAT_FILE, "w", encoding="utf-8") as f:
-            json.dump({"type": "raw", "note": "네이버 siseJson 분배 수정주가를 원시 종가로 되돌린 값"},
-                      f, ensure_ascii=False)
+            # 조회에 실패한 종목은 며칠 전 장중 값이 남아 있을 수 있어 최근 10개 날짜를 기억한다
+            today_kst = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+            keep = [d for d in unconfirmed if d != today_kst]
+            if today_open and any(d == today_open for d, _, _ in close_samples):
+                keep.append(today_open)
+                print(f"ℹ️  장 마감 전 실행 — {today_open} 값은 확정 종가가 아니므로 다음 비교에서 제외한다")
+            json.dump({"type": "raw", "note": "네이버 siseJson 분배 수정주가를 원시 종가로 되돌린 값",
+                       "unconfirmed_dates": keep[-10:]}, f, ensure_ascii=False)
 
         # 종가 기준일 보정 (비거래일 실행 시 실제 종가 날짜로 교체)
         real_date = resolve_price_date(price_date, close_samples)
