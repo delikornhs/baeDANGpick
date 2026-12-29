@@ -1,5 +1,151 @@
 [
   {
+    "id": "2026-12-end-data",
+    "type": "data",
+    "timing": "월말",
+    "month": "2026년 12월",
+    "sent_at": "2026-12-30",
+    "etfs": [
+      {
+        "code": "497780",
+        "name": "KoAct 미국천연가스인프라액티브",
+        "brand": "KoAct",
+        "manager": "삼성액티브자산운용",
+        "pay": "2027-01-04",
+        "dist": 301,
+        "rate": 3.1
+      },
+      {
+        "code": "0223A0",
+        "name": "RISE 코스닥커버드콜액티브",
+        "brand": "RISE",
+        "manager": "KB자산운용",
+        "pay": "2027-01-05",
+        "dist": 200,
+        "rate": 2.6
+      },
+      {
+        "code": "0199C0",
+        "name": "ACE 고배당주Plus커버드콜액티브",
+        "brand": "ACE",
+        "manager": "한국투자신탁운용",
+        "pay": "2027-01-04",
+        "dist": 192,
+        "rate": 2.59
+      },
+      {
+        "code": "0198A0",
+        "name": "KIWOOM 코스닥150커버드콜액티브",
+        "brand": "KIWOOM",
+        "manager": "키움투자자산운용",
+        "pay": "2027-01-05",
+        "dist": 155,
+        "rate": 2.49
+      },
+      {
+        "code": "0219E0",
+        "name": "KODEX 200커버드콜액티브",
+        "brand": "KODEX",
+        "manager": "삼성자산운용",
+        "pay": "2027-01-04",
+        "dist": 143,
+        "rate": 2.44
+      },
+      {
+        "code": "429740",
+        "name": "PLUS K리츠",
+        "brand": "PLUS",
+        "manager": "한화자산운용",
+        "pay": "2027-01-05",
+        "dist": 117,
+        "rate": 2.25
+      },
+      {
+        "code": "491620",
+        "name": "RISE 미국테크100데일리고정커버드콜",
+        "brand": "RISE",
+        "manager": "KB자산운용",
+        "pay": "2027-01-05",
+        "dist": 201,
+        "rate": 2.18
+      },
+      {
+        "code": "490590",
+        "name": "RISE 미국AI밸류체인데일리고정커버드콜",
+        "brand": "RISE",
+        "manager": "KB자산운용",
+        "pay": "2027-01-05",
+        "dist": 244,
+        "rate": 2.15
+      },
+      {
+        "code": "0279A0",
+        "name": "KIWOOM 미국반도체TOP10커버드콜",
+        "brand": "KIWOOM",
+        "manager": "키움투자자산운용",
+        "pay": "2027-01-05",
+        "dist": 221,
+        "rate": 2.01
+      },
+      {
+        "code": "472150",
+        "name": "TIGER 배당커버드콜액티브",
+        "brand": "TIGER",
+        "manager": "미래에셋자산운용",
+        "pay": "2027-01-04",
+        "dist": 288,
+        "rate": 2.0
+      },
+      {
+        "code": "0040Y0",
+        "name": "SOL 팔란티어커버드콜OTM채권혼합",
+        "brand": "SOL",
+        "manager": "신한자산운용",
+        "pay": "2027-01-04",
+        "dist": 153,
+        "rate": 1.99
+      },
+      {
+        "code": "475720",
+        "name": "RISE 200위클리커버드콜",
+        "brand": "RISE",
+        "manager": "KB자산운용",
+        "pay": "2027-01-05",
+        "dist": 160,
+        "rate": 1.75
+      },
+      {
+        "code": "494300",
+        "name": "KODEX 미국나스닥100데일리커버드콜OTM",
+        "brand": "KODEX",
+        "manager": "삼성자산운용",
+        "pay": "2027-01-04",
+        "dist": 122,
+        "rate": 1.61
+      },
+      {
+        "code": "495230",
+        "name": "KoAct 코리아밸류업액티브",
+        "brand": "KoAct",
+        "manager": "삼성액티브자산운용",
+        "pay": "2027-01-04",
+        "dist": 386,
+        "rate": 1.6
+      },
+      {
+        "code": "489030",
+        "name": "PLUS 고배당주위클리커버드콜",
+        "brand": "PLUS",
+        "manager": "한화자산운용",
+        "pay": "2027-01-05",
+        "dist": 82,
+        "rate": 1.49
+      }
+    ],
+    "sent": 31,
+    "failed": 0
+  },
+  {
     "id": "2026-12-end-schedule",
     "type": "schedule",
     "timing": "월말",
