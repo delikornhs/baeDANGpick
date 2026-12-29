@@ -20,6 +20,7 @@ import json
 import os
 import glob
 import re
+import statistics
 import subprocess
 import bisect
 import time
@@ -1543,7 +1544,7 @@ if __name__ == "__main__":
                 item["isin"], history_for_returns, notice_prev_price, item.get("freq", ""))
             item.update(stab)
 
-        # 피어그룹 평균 월분배율·월분배금 계산 → stab_level / stab_level_dist 설정
+        # 피어그룹 월분배율(평균)·월분배금(중앙값) 계산 → stab_level / stab_level_dist 설정
         peer_rates = defaultdict(list)
         peer_dists = defaultdict(list)
         for item in latest:
@@ -1553,7 +1554,8 @@ if __name__ == "__main__":
             if r > 0: peer_rates[g].append(r)
             if d > 0: peer_dists[g].append(d)
         group_avg_rate = {g: sum(v)/len(v) for g, v in peer_rates.items() if v}
-        group_avg_dist = {g: sum(v)/len(v) for g, v in peer_dists.items() if v}
+        # 분배금은 1주 가격에 비례해 커지므로 평균을 쓰면 1주 100만 원대 상품 몇 개가 기준을 끌어올린다
+        group_avg_dist = {g: statistics.median(v) for g, v in peer_dists.items() if v}
         for item in latest:
             g        = get_peer_group(item)
             my_rate  = item.get("avg_monthly_rate", 0)
@@ -1700,7 +1702,7 @@ if __name__ == "__main__":
             item["isin"], history, notice_prev_price, item.get("freq", ""))
         item.update(stab)
 
-    # 피어그룹 평균 월분배율·월분배금 계산 → stab_level / stab_level_dist 설정
+    # 피어그룹 월분배율(평균)·월분배금(중앙값) 계산 → stab_level / stab_level_dist 설정
     peer_rates = defaultdict(list)
     peer_dists = defaultdict(list)
     for item in latest:
@@ -1710,7 +1712,8 @@ if __name__ == "__main__":
         if r > 0: peer_rates[g].append(r)
         if d > 0: peer_dists[g].append(d)
     group_avg_rate = {g: sum(v)/len(v) for g, v in peer_rates.items() if v}
-    group_avg_dist = {g: sum(v)/len(v) for g, v in peer_dists.items() if v}
+    # 분배금은 1주 가격에 비례해 커지므로 평균을 쓰면 1주 100만 원대 상품 몇 개가 기준을 끌어올린다
+    group_avg_dist = {g: statistics.median(v) for g, v in peer_dists.items() if v}
     for item in latest:
         g        = get_peer_group(item)
         my_rate  = item.get("avg_monthly_rate", 0)

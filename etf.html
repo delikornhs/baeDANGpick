@@ -762,6 +762,12 @@ function updateCompareUI() {
 }
 
 // ── 피어그룹 분류 ──
+// 분배금 그룹 비교 기준. 분배금은 1주 가격에 비례해 커지므로 평균을 쓰면
+// 1주 100만 원대 상품 몇 개가 기준을 끌어올린다 → 중앙값을 쓴다.
+function median(a) {
+  const s = [...a].sort((x, y) => x - y), m = s.length >> 1;
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
 function getPeerGroup(e) {
   const freq = e.freq || '';
   const typ  = e.type || '';
@@ -850,7 +856,7 @@ function computeStab(e) {
         return p6.length > 0 ? parseFloat(avg(p6).toFixed(1)) : 0;
       }).filter(d => d > 0);
       if(peerDists.length > 0) {
-        groupAvgDist = parseFloat((peerDists.reduce((a,b)=>a+b,0) / peerDists.length).toFixed(1));
+        groupAvgDist = parseFloat(median(peerDists).toFixed(1));   // 중앙값
         levelDist = avgMonthlyDist > groupAvgDist * 1.1 ? '평균보다 높음'
                   : avgMonthlyDist < groupAvgDist * 0.9 ? '평균보다 낮음'
                   : '평균 수준';
@@ -876,14 +882,14 @@ function stabTrendBadge(trend) {
   const icon = {'증가':'↑','유지':'→','감소':'↓'}[trend] || '';
   return `<span class="stab-badge ${cls}">${icon} ${trend}</span>`;
 }
-function stabLevelBadge(level) {
+function stabLevelBadge(level, base = '평균') {   // base: 비교 기준 표기 (분배금은 중앙값이라 '중간')
   if(!level) return '<span class="stab-badge sb-keep">-</span>';
   const cls = {
     '평균보다 높음': 'sb-good',
     '평균 수준':     'sb-keep',
     '평균보다 낮음': 'sb-mid',
   }[level] || 'sb-keep';
-  return `<span class="stab-badge ${cls}">${level}</span>`;
+  return `<span class="stab-badge ${cls}">${level.replace('평균', base)}</span>`;
 }
 
 // ── 한줄 평가 ──
@@ -913,13 +919,13 @@ function autoComment(e, stab, isMonthly) {
   else if(s.level === '평균보다 낮음') parts.push(`동일 유형(${pg}) ETF 평균 대비 ${rateLabel}이 낮은 편입니다.`);
   // 분배금 수준 (분배율과 다를 때만 추가 언급)
   if(s.levelDist && s.levelDist !== s.level) {
-    if(s.levelDist === '평균보다 높음') parts.push(`주당 분배금액은 동일 유형 평균보다 높습니다.`);
-    else if(s.levelDist === '평균 수준') parts.push(`주당 분배금액은 동일 유형 평균 수준입니다.`);
-    else if(s.levelDist === '평균보다 낮음') parts.push(`주당 분배금액은 동일 유형 평균보다 낮습니다.`);
+    if(s.levelDist === '평균보다 높음') parts.push(`주당 분배금액은 동일 유형의 중간값보다 높습니다.`);
+    else if(s.levelDist === '평균 수준') parts.push(`주당 분배금액은 동일 유형의 중간 수준입니다.`);
+    else if(s.levelDist === '평균보다 낮음') parts.push(`주당 분배금액은 동일 유형의 중간값보다 낮습니다.`);
   } else if(s.levelDist && s.levelDist === s.level && s.level) {
-    if(s.levelDist === '평균보다 높음') parts[parts.length - 1] = `동일 유형(${pg}) ETF 평균 대비 ${rateLabel}과 주당 분배금액 모두 높은 편입니다.`;
+    if(s.levelDist === '평균보다 높음') parts[parts.length - 1] = `동일 유형(${pg}) ETF 대비 ${rateLabel}과 주당 분배금액 모두 높은 편입니다.`;
     else if(s.levelDist === '평균 수준') parts[parts.length - 1] = `동일 유형(${pg}) ETF와 비슷한 수준의 ${rateLabel}·분배금액입니다.`;
-    else if(s.levelDist === '평균보다 낮음') parts[parts.length - 1] = `동일 유형(${pg}) ETF 평균 대비 ${rateLabel}과 주당 분배금액 모두 낮은 편입니다.`;
+    else if(s.levelDist === '평균보다 낮음') parts[parts.length - 1] = `동일 유형(${pg}) ETF 대비 ${rateLabel}과 주당 분배금액 모두 낮은 편입니다.`;
   }
   if(!parts.length) return '분배금 데이터가 충분히 쌓이면 자동 평가가 표시됩니다.';
   return parts.map((p, i) => `${i+1}) ${p}`).join('<br>');
@@ -1302,8 +1308,8 @@ function render(e) {
     <div class="stab-row">
       <span class="stab-label">${isMonthlyFreq ? '월분배 수준' : '분배 수준'}<br><span style="font-size:10px;font-weight:400;color:var(--ink4)">(분배금)</span></span>
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-        ${stabLevelBadge(s.levelDist)}
-        ${stabAvgDist ? `<span style="font-size:11px;color:var(--ink3)">${isMonthlyFreq ? '월평균' : '평균'} ${stabAvgDist.toFixed(0)}원 · 그룹평균 ${stabGroupDist ? stabGroupDist.toFixed(0) : '-'}원</span>` : ''}
+        ${stabLevelBadge(s.levelDist, '중간')}
+        ${stabAvgDist ? `<span style="font-size:11px;color:var(--ink3)">${isMonthlyFreq ? '월평균' : '평균'} ${stabAvgDist.toFixed(0)}원 · 그룹 중앙값 ${stabGroupDist ? stabGroupDist.toFixed(0) : '-'}원</span>` : ''}
       </div>
     </div>
     <div class="comment-box">${autoComment(e, s, isMonthlyFreq)}</div>
@@ -1344,7 +1350,7 @@ function render(e) {
               평균 수준<br>
               평균보다 낮음
             </td>
-            <td>${isMonthlyFreq ? '최근 6개월' : '최근 4건'} 평균 ${isMonthlyFreq ? '월분배율·월분배금' : '분배율·분배금'}을 동일 유형 그룹 평균과 비교.<br>±10% 이내는 평균 수준<br><span style="color:var(--ink4)">유형: 커버드콜 / 리츠 / 일반배당 / 분기배당이상</span></td>
+            <td>${isMonthlyFreq ? '최근 6개월' : '최근 4건'} 평균 ${isMonthlyFreq ? '월분배율·월분배금' : '분배율·분배금'}을 동일 유형 그룹과 비교.<br>분배율은 그룹 평균, 분배금은 그룹 중앙값(가운데 값) 기준<br>±10% 이내는 평균(중간) 수준<br><span style="color:var(--ink4)">유형: 커버드콜 / 리츠 / 일반배당 / 분기배당이상</span></td>
           </tr>
         </tbody>
       </table>

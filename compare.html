@@ -179,6 +179,12 @@ const PALETTE = [
 ];
 const CHIP_CLS  = ['chip-0','chip-1','chip-2'];
 
+// 분배금 그룹 비교 기준. 분배금은 1주 가격에 비례해 커지므로 평균을 쓰면
+// 1주 100만 원대 상품 몇 개가 기준을 끌어올린다 → 중앙값을 쓴다.
+function median(a) {
+  const s = [...a].sort((x, y) => x - y), m = s.length >> 1;
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+}
 function getPeerGroup(e) {
   const freq = e.freq || '';
   const typ  = e.type || '';
@@ -251,7 +257,7 @@ function computeStab(e) {
         return p6.length > 0 ? parseFloat(avg(p6).toFixed(1)) : 0;
       }).filter(d => d > 0);
       if(peerDists.length > 0) {
-        groupAvgDist = parseFloat((peerDists.reduce((a,b)=>a+b,0)/peerDists.length).toFixed(1));
+        groupAvgDist = parseFloat(median(peerDists).toFixed(1));   // 중앙값
         levelDist = avgMonthlyDist > groupAvgDist*1.1 ? '평균보다 높음'
                   : avgMonthlyDist < groupAvgDist*0.9 ? '평균보다 낮음'
                   : '평균 수준';
@@ -272,14 +278,14 @@ function trendBadge(trend) {
   const icon = {'증가':'↑','유지':'→','감소':'↓'}[trend]||'';
   return `<span class="badge ${cls}">${icon} ${trend}</span>`;
 }
-function levelBadge(level) {
+function levelBadge(level, base = '평균') {   // base: 비교 기준 표기 (분배금은 중앙값이라 '중간')
   if(!level) return '<span class="badge sb-keep">-</span>';
   const cls = {
     '평균보다 높음': 'sb-good',
     '평균 수준':     'sb-keep',
     '평균보다 낮음': 'sb-mid',
   }[level] || 'sb-keep';
-  return `<span class="badge ${cls}">${level}</span>`;
+  return `<span class="badge ${cls}">${level.replace('평균', base)}</span>`;
 }
 
 function removeEtf(code) {
@@ -437,7 +443,7 @@ function renderAll(etfs) {
       const v = (e.stab||{})[getter];
       if(label==='안정성') return `<td>${stabBadge(v)}</td>`;
       if(label==='추세')   return `<td>${trendBadge(v)}</td>`;
-      if(label.startsWith('월분배 수준')) return `<td>${levelBadge(v)}</td>`;
+      if(label.startsWith('월분배 수준')) return `<td>${levelBadge(v, getter==='levelDist' ? '중간' : '평균')}</td>`;
       return `<td>${v||'-'}</td>`;
     }).join('');
     return `<tr><td>${label}</td>${cells}</tr>`;
