@@ -174,6 +174,16 @@ jobs:
           set -o pipefail
           python -X utf8 etf_data_processor.py 2>&1 | tail -40 | tee process.log
 
+      # 매일 종가 워크플로는 이미 등록된 상품의 종가만 받는다. 첫 분배로 방금 등록된 상품은
+      # 종가 이력이 없어서, 분배율 상위권에 들면 데이터 뉴스레터가 다음 날까지 보류됐다
+      # (2026-12-11, 12-29). 프로세서가 상품을 등록한 직후 이력을 채운다.
+      - name: Fill price history for new listings
+        if: steps.fetch.outputs.new_files == 'true' || inputs.force_process
+        continue-on-error: true      # 실패해도 다음 종가 워크플로가 받는다 (발송만 늦어짐)
+        run: |
+          set -o pipefail
+          python -X utf8 kind_prices.py 2>&1 | tee prices.log
+
       - name: Verify data
         id: verify
         if: steps.fetch.outputs.new_files == 'true' || inputs.force_process
@@ -189,7 +199,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/raw data/output/latest.json data/output/history.json \
-                  data/output/etf_data.js data/output/etf_meta.json index.html
+                  data/output/etf_data.js data/output/etf_meta.json \
+                  data/output/price_history index.html
           if git diff --cached --quiet; then
             echo "변경 없음"
             exit 0
@@ -199,9 +210,9 @@ jobs:
           # (리베이스 중에는 ours/theirs 의미가 뒤집힌다 — CLAUDE.md 참조)
           if ! git pull --rebase origin master; then
             git checkout --theirs data/raw data/output/latest.json data/output/history.json \
-                                  data/output/etf_data.js index.html
+                                  data/output/etf_data.js data/output/price_history index.html
             git add data/raw data/output/latest.json data/output/history.json \
-                    data/output/etf_data.js index.html
+                    data/output/etf_data.js data/output/price_history index.html
             GIT_EDITOR=true git rebase --continue
           fi
           git push

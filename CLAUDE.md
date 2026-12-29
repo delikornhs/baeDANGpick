@@ -1673,6 +1673,9 @@ python -X utf8 auto_data_newsletter.py --today 2026-10-13      # 관문 결과�
 - `kind_fetch.py` — 분배금 공시(XLS) 수집 → `data/raw/YY년 M월/`
 - `kind_schedule.py` — 설정/환매 공시에서 최종매수일·배당락일·기준일 산출
 - `kind_meta.py` — data/raw에 있는데 메타 캐시에 없는 신규 종목의 메타 보충 (프로세서 전에 실행)
+- `kind_prices.py` — 첫 분배로 방금 등록된 월배당 상품의 종가 이력 보충 (프로세서 **후**에 실행, 2026-12-29).
+  종가 워크플로는 이미 등록된 상품만 받아서, 신규 상품이 분배율 상위 15개에 들면 데이터 뉴스레터가
+  '종가 이력 없음'으로 보류됐다(12/11, 12/29). 당일 값은 장중 가격일 수 있어 저장하지 않는다
 - `kind_verify.py` — 프로세서 결과가 사이트에 올려도 되는 상태인지 검증 (통과 0 / 실패 1)
 - `krx_calendar.py` — 한국거래소 영업일과 정규 회차 날짜(최종매수·배당락·기준일) 계산
 - `auto_schedule.py` · `auto_data_newsletter.py` · `auto_common.py` — 일정·뉴스레터 자동화 (위 섹션)
